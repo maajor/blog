@@ -4,17 +4,17 @@ import AboutContent from "./AboutContent";
 export const metadata = {
   title: "About",
   description:
-    "Deep tech is a cost in mass markets — years in big game studios taught me that. Now running the opposite experiment: a one-person studio making things where depth is the product.",
+    "Calm precision against AI sprawl: an architect turned real-time simulation engineer building voxel physics engines, VR rendering, mod frameworks, and multiplayer sync.",
   openGraph: {
     title: "About | 码工图形",
     description:
-      "Deep tech is a cost in mass markets — years in big game studios taught me that. Now running the opposite experiment: a one-person studio making things where depth is the product.",
+      "Calm precision against AI sprawl: an architect turned real-time simulation engineer building voxel physics engines, VR rendering, mod frameworks, and multiplayer sync.",
   },
   twitter: {
     card: "summary" as const,
     title: "About | 码工图形",
     description:
-      "Deep tech is a cost in mass markets — years in big game studios taught me that. Now running the opposite experiment: a one-person studio making things where depth is the product.",
+      "Calm precision against AI sprawl: an architect turned real-time simulation engineer building voxel physics engines, VR rendering, mod frameworks, and multiplayer sync.",
   },
 };
 

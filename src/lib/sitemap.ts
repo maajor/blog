@@ -18,7 +18,8 @@ export function generateSitemap() {
   entries.push(
     { loc: siteUrl, changefreq: "monthly", priority: 1.0 },
     { loc: `${siteUrl}/blog/`, changefreq: "weekly", priority: 0.9 },
-    { loc: `${siteUrl}/about/`, changefreq: "monthly", priority: 0.7 }
+    { loc: `${siteUrl}/about/`, changefreq: "monthly", priority: 0.7 },
+    { loc: `${siteUrl}/resume/`, changefreq: "monthly", priority: 0.6 }
   );
 
   // Blog posts

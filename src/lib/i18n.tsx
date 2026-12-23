@@ -30,7 +30,9 @@ const translations: Record<Lang, Translations> = {
     "about.writing": "Writing",
     "about.contact": "Contact",
     "about.contact.wechat": "WeChat @major0120 for consulting",
-    "project.voxel": "Voxel sandbox on Meta Quest",
+    "about.resume": "Full résumé",
+    "project.voxel":
+      "Voxel physics sandbox on Meta Quest & Steam — voxel physics engine, rendering, mod framework, and network sync",
     "project.credits": "Far Cry 6, Assassin's Creed Valhalla and more",
     "project.windtunnel": "Real-time fluid dynamics playground",
     "game.speed": "Speed",
@@ -64,7 +66,9 @@ const translations: Record<Lang, Translations> = {
     "about.writing": "文章",
     "about.contact": "联系方式",
     "about.contact.wechat": "技术咨询可加微信 @major0120",
-    "project.voxel": "Meta Quest 上的体素沙盒",
+    "about.resume": "完整简历",
+    "project.voxel":
+      "Meta Quest / Steam 上的体素物理沙盒——负责体素物理引擎、渲染、Mod 框架与网络同步",
     "project.credits": "《孤岛惊魂6》《刺客信条：英灵殿》等",
     "project.windtunnel": "实时流体力学模拟",
     "game.speed": "速度",
