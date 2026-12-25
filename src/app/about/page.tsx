@@ -26,7 +26,9 @@ const featuredSlugs = [
 
 export default function AboutPage() {
   const allPosts = getAllPosts();
-  const posts = allPosts.filter((p) => featuredSlugs.includes(p.slug));
+  const posts = allPosts
+    .filter((p) => featuredSlugs.includes(p.slug))
+    .map(({ slug, title, abstract }) => ({ slug, title, abstract }));
 
   return <AboutContent posts={posts} />;
 }

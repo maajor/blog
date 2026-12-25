@@ -20,7 +20,13 @@ export const metadata = {
 };
 
 export default function BlogPage() {
-  const allPosts = getAllPosts();
+  const allPosts = getAllPosts().map(({ slug, title, date, tags, abstract }) => ({
+    slug,
+    title,
+    date,
+    tags,
+    abstract,
+  }));
   const allTags = getAllTags();
 
   return (
