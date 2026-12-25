@@ -56,5 +56,8 @@ jobs:
           EOF
 
       - name: Sync to COS (incremental)
-        # Omit --delete so old hashed _next/static chunks remain available for CDN/browser-cached HTML
-        run: ./coscli sync out/ cos://blog/ -r --force --skip-dir --routines 20
+        # 1. Upload _next/ assets first so new JS/CSS chunks exist before new HTML/TXT references them.
+        # 2. Omit --delete so old hashed _next/static chunks remain available for CDN/browser-cached HTML.
+        run: |
+          ./coscli sync out/_next/ cos://blog/_next/ -r --force --skip-dir --routines 20
+          ./coscli sync out/ cos://blog/ -r --force --skip-dir --routines 20
