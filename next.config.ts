@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   output: "export",
   trailingSlash: true,
   reactStrictMode: false,
+  generateBuildId: async () => "static",
   images: {
     unoptimized: true,
   },

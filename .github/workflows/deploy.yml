@@ -56,4 +56,4 @@ jobs:
           EOF
 
       - name: Sync to COS (incremental)
-        run: ./coscli sync out/ cos://blog/ -r --delete --force
+        run: ./coscli sync out/ cos://blog/ -r --delete --force --skip-dir --routines 20
